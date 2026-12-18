@@ -150,8 +150,8 @@ You should see something like `git version 2.43.0`. If you see `command not foun
 In the Terminal:
 
 ```bash
-git config --global user.name "Your Name"
-git config --global user.email "your-email@example.com"
+git config --global user.name "buxin-lmu"
+git config --global user.email "buxin.lmu@gmail.com"
 ```
 
 Use the email address you used to sign up for GitHub.
